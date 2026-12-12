@@ -1,0 +1,14 @@
+# artefak runtime (dibuat ulang tiap run)
+proxy.crt
+proxy.key
+*.log
+mitm_evidence.log
+
+# python
+__pycache__/
+*.pyc
+
+# folder lokal, tidak untuk repo
+arsip/
+out-of-scope-ech/
+bukti/
